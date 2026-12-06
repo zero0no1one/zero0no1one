@@ -48,11 +48,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zero0no1one&show_icons=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9&border_radius=12" alt="Mr.No_One's GitHub stats" width="480" />
+  <img src="./profile-summary-card-output/default/3-stats.svg" alt="Mr.No_One's GitHub stats" width="480" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zero0no1one&layout=compact&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=c9d1d9&border_radius=12" alt="Most used languages across my repositories" width="400" />
+  <img src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Most used languages across my repositories" width="400" />
 </p>
 
 ## 🔥 Contribution Streak
