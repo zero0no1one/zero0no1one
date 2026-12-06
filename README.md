@@ -48,17 +48,14 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/default/3-stats.svg" alt="Mr.No_One's GitHub stats" width="480" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Most used languages across my repositories" width="400" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Mr.No_One's GitHub stats" width="300" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages across my repositories" width="300" />
 </p>
 
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=zero0no1one&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=94A3B8&border_radius=12" alt="Mr.No_One's GitHub contribution streak" width="495" />
+  <img src="https://streak-stats.demolab.com/?user=zero0no1one&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=94A3B8&border_radius=12" alt="Mr.No_One's GitHub contribution streak" width="400" />
 </p>
 
 <br />
